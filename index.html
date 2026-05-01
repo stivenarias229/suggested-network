@@ -18,11 +18,17 @@
     <script src="script.js" defer></script>
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="bg-orb orb-one" aria-hidden="true"></div>
+    <div class="bg-orb orb-two" aria-hidden="true"></div>
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
     <header class="site-header">
       <nav class="navbar container" aria-label="Navegacion principal">
-        <a class="brand" href="#inicio">Aqui entre iguales</a>
+        <a class="brand" href="#inicio">
+          <span class="brand-mark"></span>
+          Aqui entre iguales
+        </a>
         <button
           class="menu-toggle"
           type="button"
@@ -56,36 +62,57 @@
               <strong>"Protejo sus Datos"</strong>, con enfoque en
               disponibilidad, confidencialidad e integridad de la informacion.
             </p>
-            <a class="btn-primary" href="#desarrollo">Explorar analisis</a>
+            <div class="hero-actions">
+              <a class="btn-primary" href="#desarrollo">Explorar analisis</a>
+              <a class="btn-ghost" href="#referencias">Ver fuentes APA</a>
+            </div>
+            <div class="hero-stats">
+              <article class="stat-pill">
+                <span>06</span>
+                <p>Puntos analizados</p>
+              </article>
+              <article class="stat-pill">
+                <span>11</span>
+                <p>Referencias academicas</p>
+              </article>
+              <article class="stat-pill">
+                <span>24/7</span>
+                <p>Enfoque de disponibilidad</p>
+              </article>
+            </div>
           </div>
-          <figure class="hero-visual reveal">
+          <figure class="hero-visual reveal parallax" data-speed="0.08">
             <img
               src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80"
               alt="Centro de datos con servidores y luces azules"
             />
+            <figcaption>Infraestructura moderna orientada a seguridad y continuidad.</figcaption>
           </figure>
         </div>
       </section>
 
       <section id="portada" class="section container reveal">
-        <h2>Portada academica</h2>
+        <div class="section-head">
+          <h2>Portada academica</h2>
+          <p>Datos institucionales y del trabajo presentado.</p>
+        </div>
         <div class="card-grid two">
-          <article class="card">
+          <article class="card glow-card">
             <h3>Titulo del trabajo</h3>
             <p><strong>Aqui entre iguales</strong></p>
           </article>
-          <article class="card">
+          <article class="card glow-card">
             <h3>Autores</h3>
             <ul>
               <li>Julian Ricardo Aranda Gutierrez</li>
               <li>Stiven Andres Arias Jaramillo</li>
             </ul>
           </article>
-          <article class="card">
+          <article class="card glow-card">
             <h3>Docente</h3>
             <p>Carlos Henry Lopez Bermudez</p>
           </article>
-          <article class="card">
+          <article class="card glow-card">
             <h3>Institucion y programa</h3>
             <p>Fundacion Universitaria del Area Andina</p>
             <p>Ingenieria de Sistemas</p>
@@ -96,7 +123,7 @@
       </section>
 
       <section id="introduccion" class="section section-alt reveal">
-        <div class="container narrow">
+        <div class="container narrow framed">
           <h2>Introduccion</h2>
           <p>
             En el contexto actual, donde la informacion se ha convertido en uno
@@ -130,9 +157,12 @@
       </section>
 
       <section id="objetivos" class="section container reveal">
-        <h2>Objetivos</h2>
+        <div class="section-head">
+          <h2>Objetivos</h2>
+          <p>Direccion estrategica del analisis de arquitectura y seguridad.</p>
+        </div>
         <div class="card-grid">
-          <article class="card">
+          <article class="card glow-card">
             <h3>Objetivo general</h3>
             <p>
               Analizar y proponer una arquitectura de red adecuada para la
@@ -143,7 +173,7 @@
               servicios en la nube.
             </p>
           </article>
-          <article class="card">
+          <article class="card glow-card">
             <h3>Objetivos especificos</h3>
             <ul>
               <li>
@@ -178,16 +208,19 @@
 
       <section id="desarrollo" class="section section-alt">
         <div class="container">
-          <h2 class="reveal">Desarrollo de la actividad</h2>
-          <p class="section-intro reveal">
-            A continuacion se presenta el analisis de los seis puntos de la
-            actividad, con argumentos tecnicos y referencias en formato APA.
-          </p>
+          <div class="section-head reveal">
+            <h2>Desarrollo de la actividad</h2>
+            <p>
+              A continuacion se presenta el analisis de los seis puntos de la
+              actividad, con argumentos tecnicos y referencias en formato APA.
+            </p>
+          </div>
 
           <div class="timeline">
             <article class="timeline-item card reveal">
+              <span class="item-index">01</span>
               <h3>
-                1) Tipo de red propuesto por la directiva y ventajas tecnicas
+                Tipo de red propuesto por la directiva y ventajas tecnicas
               </h3>
               <p>
                 La solucion planteada corresponde a una
@@ -204,7 +237,8 @@
             </article>
 
             <article class="timeline-item card reveal">
-              <h3>2) Consecuencias en seguridad de la informacion (cita APA)</h3>
+              <span class="item-index">02</span>
+              <h3>Consecuencias en seguridad de la informacion (cita APA)</h3>
               <p>
                 Desde el punto de vista de la seguridad, la propuesta presenta
                 multiples vulnerabilidades. Al no existir segmentacion de red,
@@ -227,7 +261,8 @@
             </article>
 
             <article class="timeline-item card reveal">
-              <h3>3) Condiciones para implementar una red cliente-servidor</h3>
+              <span class="item-index">03</span>
+              <h3>Condiciones para implementar una red cliente-servidor</h3>
               <p>
                 Para mejorar la infraestructura, es necesario implementar un
                 modelo cliente-servidor, el cual requiere:
@@ -242,7 +277,8 @@
             </article>
 
             <article class="timeline-item card reveal">
-              <h3>4) Desventajas del modelo cliente-servidor (cita APA)</h3>
+              <span class="item-index">04</span>
+              <h3>Desventajas del modelo cliente-servidor (cita APA)</h3>
               <p>Entre las principales desventajas se encuentran:</p>
               <ul>
                 <li>Mayor costo de implementacion</li>
@@ -257,7 +293,8 @@
             </article>
 
             <article class="timeline-item card reveal">
-              <h3>5) Ventajas de usar una solucion cliente-servidor</h3>
+              <span class="item-index">05</span>
+              <h3>Ventajas de usar una solucion cliente-servidor</h3>
               <p>Las ventajas mas relevantes son:</p>
               <ul>
                 <li>Administracion centralizada</li>
@@ -269,7 +306,8 @@
             </article>
 
             <article class="timeline-item card reveal architecture">
-              <h3>6) Arquitectura de red sugerida a la directiva</h3>
+              <span class="item-index">06</span>
+              <h3>Arquitectura de red sugerida a la directiva</h3>
               <p>
                 Se propone una
                 <strong>arquitectura hibrida</strong> que combine
@@ -331,7 +369,7 @@
       </section>
 
       <section id="conclusion" class="section section-alt reveal">
-        <div class="container narrow">
+        <div class="container narrow framed">
           <h2>Conclusion</h2>
           <p>
             La propuesta inicial planteada por los directivos, aunque funcional,
@@ -354,8 +392,11 @@
       </section>
 
       <section id="referencias" class="section container reveal">
-        <h2>Referencias</h2>
-        <ol class="references-list">
+        <div class="section-head">
+          <h2>Referencias</h2>
+          <p>Fuentes bibliograficas utilizadas en el analisis.</p>
+        </div>
+        <ol class="references-list card">
           <li>Stallings, W. (2017). <em>Network Security Essentials</em>. Pearson.</li>
           <li>Tanenbaum, A. S. (2011). <em>Computer Networks</em>. Pearson.</li>
           <li>Amazon Web Services. (2023). <em>AWS Security Best Practices</em>.</li>
@@ -379,6 +420,8 @@
         </ol>
       </section>
     </main>
+
+    <button class="back-top" type="button" aria-label="Volver arriba">↑</button>
 
     <footer class="site-footer">
       <div class="container">

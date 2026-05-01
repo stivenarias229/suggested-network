@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Actividad evaluativa de Sistemas Operativos II sobre arquitectura de red y seguridad para la empresa Protejo sus Datos."
+    />
+    <title>Aqui entre iguales | Arquitectura de Red Segura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Navegacion principal">
+        <a class="brand" href="#inicio">Aqui entre iguales</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Abrir menu de navegacion"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="menu" class="nav-links">
+          <li><a href="#portada">Portada</a></li>
+          <li><a href="#introduccion">Introduccion</a></li>
+          <li><a href="#objetivos">Objetivos</a></li>
+          <li><a href="#desarrollo">Desarrollo</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+          <li><a href="#referencias">Referencias</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section id="inicio" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Actividad evaluativa | Sistemas Operativos II</p>
+            <h1>Arquitectura de red segura para servicios en la nube</h1>
+            <p>
+              Analisis tecnico de la propuesta de red para la empresa de prueba
+              <strong>"Protejo sus Datos"</strong>, con enfoque en
+              disponibilidad, confidencialidad e integridad de la informacion.
+            </p>
+            <a class="btn-primary" href="#desarrollo">Explorar analisis</a>
+          </div>
+          <figure class="hero-visual reveal">
+            <img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80"
+              alt="Centro de datos con servidores y luces azules"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section id="portada" class="section container reveal">
+        <h2>Portada academica</h2>
+        <div class="card-grid two">
+          <article class="card">
+            <h3>Titulo del trabajo</h3>
+            <p><strong>Aqui entre iguales</strong></p>
+          </article>
+          <article class="card">
+            <h3>Autores</h3>
+            <ul>
+              <li>Julian Ricardo Aranda Gutierrez</li>
+              <li>Stiven Andres Arias Jaramillo</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Docente</h3>
+            <p>Carlos Henry Lopez Bermudez</p>
+          </article>
+          <article class="card">
+            <h3>Institucion y programa</h3>
+            <p>Fundacion Universitaria del Area Andina</p>
+            <p>Ingenieria de Sistemas</p>
+            <p>Sistemas Operativos II</p>
+            <p>2026</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="introduccion" class="section section-alt reveal">
+        <div class="container narrow">
+          <h2>Introduccion</h2>
+          <p>
+            En el contexto actual, donde la informacion se ha convertido en uno
+            de los activos mas valiosos para las organizaciones, garantizar su
+            disponibilidad, confidencialidad e integridad es un reto
+            fundamental. A partir de este panorama, la empresa de prueba
+            <strong>"Protejo sus Datos"</strong> busca incursionar en el mercado
+            colombiano ofreciendo servicios de almacenamiento en la nube,
+            apoyandose en proveedores consolidados como Amazon Web Services, con
+            el objetivo de brindar soluciones confiables y disponibles 24/7.
+          </p>
+          <p>
+            Sin embargo, mas alla de la infraestructura en la nube, es necesario
+            analizar como se estructura la red interna de la organizacion,
+            especialmente cuando se plantea compartir el acceso a Internet
+            mediante un switch entre equipos administrativos y tecnicos. Esta
+            decision, aunque puede representar una reduccion de costos, tambien
+            implica retos importantes en terminos de rendimiento, escalabilidad
+            y, sobre todo, seguridad de la informacion.
+          </p>
+          <p>
+            En este trabajo se realiza un analisis tecnico de la solucion
+            propuesta por la directiva, evaluando el tipo de red que se
+            implementaria, sus ventajas y riesgos, y proponiendo alternativas
+            mas robustas como el modelo cliente-servidor. Todo esto con el fin
+            de plantear una arquitectura de red adecuada que responda a las
+            necesidades de la empresa y cumpla con los estandares actuales de
+            seguridad y disponibilidad.
+          </p>
+        </div>
+      </section>
+
+      <section id="objetivos" class="section container reveal">
+        <h2>Objetivos</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Objetivo general</h3>
+            <p>
+              Analizar y proponer una arquitectura de red adecuada para la
+              empresa de prueba "Protejo sus Datos", evaluando las implicaciones
+              tecnicas y de seguridad de la solucion planteada, y considerando
+              alternativas como el modelo cliente-servidor que garanticen la
+              disponibilidad, confidencialidad y eficiencia en la gestion de los
+              servicios en la nube.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Objetivos especificos</h3>
+            <ul>
+              <li>
+                Identificar el tipo de red que se implementaria a partir de la
+                propuesta de la directiva y explicar sus principales
+                caracteristicas tecnicas.
+              </li>
+              <li>
+                Evaluar los posibles riesgos y consecuencias en terminos de
+                seguridad de la informacion derivados de la implementacion de
+                una red compartida mediante un switch.
+              </li>
+              <li>
+                Analizar las condiciones necesarias para implementar una
+                arquitectura cliente-servidor dentro del contexto planteado.
+              </li>
+              <li>
+                Describir las ventajas y desventajas del modelo
+                cliente-servidor, teniendo en cuenta su impacto en el
+                rendimiento, la seguridad y la administracion de la red.
+              </li>
+              <li>
+                Proponer una arquitectura de red adecuada para la empresa,
+                definiendo los roles de los equipos, sistemas operativos,
+                perfiles de usuario y caracteristicas tecnicas necesarias para
+                su correcto funcionamiento.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="desarrollo" class="section section-alt">
+        <div class="container">
+          <h2 class="reveal">Desarrollo de la actividad</h2>
+          <p class="section-intro reveal">
+            A continuacion se presenta el analisis de los seis puntos de la
+            actividad, con argumentos tecnicos y referencias en formato APA.
+          </p>
+
+          <div class="timeline">
+            <article class="timeline-item card reveal">
+              <h3>
+                1) Tipo de red propuesto por la directiva y ventajas tecnicas
+              </h3>
+              <p>
+                La solucion planteada corresponde a una
+                <strong>red de area local (LAN)</strong>, donde los equipos se
+                conectan a traves de un switch para compartir el acceso a
+                Internet.
+              </p>
+              <p>
+                Este tipo de red permite una implementacion sencilla y de bajo
+                costo, facilitando la comunicacion entre dispositivos. No
+                obstante, es una solucion basica que no contempla mecanismos
+                avanzados de seguridad ni segmentacion de red.
+              </p>
+            </article>
+
+            <article class="timeline-item card reveal">
+              <h3>2) Consecuencias en seguridad de la informacion (cita APA)</h3>
+              <p>
+                Desde el punto de vista de la seguridad, la propuesta presenta
+                multiples vulnerabilidades. Al no existir segmentacion de red,
+                todos los dispositivos comparten el mismo entorno, lo que
+                facilita ataques internos, accesos no autorizados y propagacion
+                de malware. Ademas, no se contemplan controles de acceso ni
+                mecanismos de monitoreo.
+              </p>
+              <p>Esto afecta directamente los principios de:</p>
+              <ul>
+                <li>Confidencialidad</li>
+                <li>Integridad</li>
+                <li>Disponibilidad</li>
+              </ul>
+              <p class="citation">
+                Segun Stallings (2017), la ausencia de controles de seguridad en
+                redes corporativas representa un riesgo significativo para la
+                proteccion de la informacion.
+              </p>
+            </article>
+
+            <article class="timeline-item card reveal">
+              <h3>3) Condiciones para implementar una red cliente-servidor</h3>
+              <p>
+                Para mejorar la infraestructura, es necesario implementar un
+                modelo cliente-servidor, el cual requiere:
+              </p>
+              <ul>
+                <li>Servidores dedicados</li>
+                <li>Sistemas operativos especializados (Linux o Windows Server)</li>
+                <li>Control de acceso centralizado</li>
+                <li>Politicas de seguridad</li>
+                <li>Segmentacion de red mediante VLANs</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item card reveal">
+              <h3>4) Desventajas del modelo cliente-servidor (cita APA)</h3>
+              <p>Entre las principales desventajas se encuentran:</p>
+              <ul>
+                <li>Mayor costo de implementacion</li>
+                <li>Necesidad de personal especializado</li>
+                <li>Dependencia del servidor central</li>
+              </ul>
+              <p class="citation">
+                De acuerdo con Tanenbaum (2011), este modelo puede presentar
+                puntos unicos de falla si no se implementan mecanismos de
+                redundancia.
+              </p>
+            </article>
+
+            <article class="timeline-item card reveal">
+              <h3>5) Ventajas de usar una solucion cliente-servidor</h3>
+              <p>Las ventajas mas relevantes son:</p>
+              <ul>
+                <li>Administracion centralizada</li>
+                <li>Mayor seguridad</li>
+                <li>Control de usuarios</li>
+                <li>Escalabilidad</li>
+                <li>Mejor rendimiento</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item card reveal architecture">
+              <h3>6) Arquitectura de red sugerida a la directiva</h3>
+              <p>
+                Se propone una
+                <strong>arquitectura hibrida</strong> que combine
+                infraestructura local con servicios en la nube.
+              </p>
+
+              <div class="architecture-grid">
+                <div>
+                  <h4>Segmentacion de red</h4>
+                  <ul>
+                    <li>VLAN administrativa</li>
+                    <li>VLAN de ingenieros</li>
+                    <li>VLAN de acceso restringido</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Seguridad</h4>
+                  <ul>
+                    <li>Firewall perimetral</li>
+                    <li>Sistema IDS/IPS</li>
+                    <li>Acceso remoto mediante VPN</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Servidores</h4>
+                  <ul>
+                    <li>Servidor de autenticacion</li>
+                    <li>Servidor de archivos</li>
+                    <li>Servidor de respaldo</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Usuarios y roles</h4>
+                  <ul>
+                    <li>Administradores: acceso total</li>
+                    <li>Ingenieros: configuracion y soporte</li>
+                    <li>Area administrativa: acceso limitado</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container highlight reveal">
+        <div class="highlight-content">
+          <h2>Vision integral de la propuesta</h2>
+          <p>
+            Una arquitectura bien segmentada, con controles centralizados y
+            buenas practicas de seguridad, permite a la organizacion operar con
+            mayor resiliencia y sostener su oferta de servicios en la nube.
+          </p>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80"
+          alt="Mapa digital con conexiones de red global"
+        />
+      </section>
+
+      <section id="conclusion" class="section section-alt reveal">
+        <div class="container narrow">
+          <h2>Conclusion</h2>
+          <p>
+            La propuesta inicial planteada por los directivos, aunque funcional,
+            no cumple con los requerimientos de seguridad necesarios para una
+            empresa que ofrece servicios en la nube.
+          </p>
+          <p>
+            Se evidencio que la falta de segmentacion y control representa un
+            riesgo significativo para la informacion. Por ello, se recomienda
+            implementar un modelo cliente-servidor con una arquitectura de red
+            hibrida que permita mejorar la gestion, seguridad y disponibilidad
+            de los servicios.
+          </p>
+          <p>
+            Finalmente, el uso de soluciones en la nube permite optimizar
+            recursos y garantizar continuidad operativa, siempre que se
+            implementen buenas practicas de seguridad.
+          </p>
+        </div>
+      </section>
+
+      <section id="referencias" class="section container reveal">
+        <h2>Referencias</h2>
+        <ol class="references-list">
+          <li>Stallings, W. (2017). <em>Network Security Essentials</em>. Pearson.</li>
+          <li>Tanenbaum, A. S. (2011). <em>Computer Networks</em>. Pearson.</li>
+          <li>Amazon Web Services. (2023). <em>AWS Security Best Practices</em>.</li>
+          <li>
+            National Institute of Standards and Technology. (2011).
+            <em>The NIST Definition of Cloud Computing</em>.
+          </li>
+          <li>Cisco Systems. (2020). <em>Enterprise Network Architecture Guide</em>.</li>
+          <li>
+            International Organization for Standardization. (2013).
+            <em>ISO/IEC 27001 Information Security Standard</em>.
+          </li>
+          <li>
+            European Union Agency for Cybersecurity. (2022).
+            <em>Cybersecurity Guidelines</em>.
+          </li>
+          <li>Microsoft. (2021). <em>Windows Server Documentation</em>.</li>
+          <li>Amazon. (2023). <em>AWS Cloud Architecture Best Practices</em>.</li>
+          <li>SANS Institute. (2020). <em>Security Policies and Practices</em>.</li>
+          <li>Red Hat. (2022). <em>Enterprise Linux Overview</em>.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          Actividad Evaluativa Eje 2 - Sistemas Operativos II | Fundacion
+          Universitaria del Area Andina
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
